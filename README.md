@@ -21,9 +21,6 @@ Je suis Valentin ! Je suis actuellement en études d'informatique à l'EPSI et e
 - 🪪 [CV](https://www.valentin-fiess.fr/assets/assets_index/CV_Valentin_Fiess.pdf)
 - 💼 [Linked in](https://www.linkedin.com/in/valentin-fiess/)
 
-![Discord](https://img.shields.io/badge/valmtp-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-![Telegram](https://img.shields.io/badge/ValMtp-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
-
 ## Stats
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ValMtp3&theme=graywhite&animation=load)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ValMtp3&theme=graywhite&animation=load)
