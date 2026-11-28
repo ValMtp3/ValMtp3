@@ -1,15 +1,23 @@
-<h1 align="center">Salut, moi c'est Valentin 🦞</h1>
+<div align="center">
 
-<p align="center"><b>Ingénieur IA &amp; Data</b> à Montpellier — RAG, LLM, pipelines data &amp; MLOps.</p>
-<p align="center">💼 Chez <a href="https://shaarp.ai">Shaarp</a> · 🎓 Licence Data/IA, EPSI (RNCP 6)</p>
+# Salut, moi c'est Valentin 🦞
 
-<p align="center">
-  <a href="https://valentin-fiess.fr"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-valentin--fiess.fr-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/valentin-fiess/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://valentin-fiess.fr/assets/assets_index/CV_Valentin_Fiess.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-E34F26?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
-</p>
+**Ingénieur IA & Data** à Montpellier — RAG, LLM, pipelines data & MLOps
 
-## 🚀 Quelques projets
+💼 Chez [Shaarp](https://shaarp.ai) · 🎓 Licence Data/IA, EPSI (RNCP 6)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-valentin--fiess.fr-0A66C2?style=for-the-badge)](https://valentin-fiess.fr)
+[![Chatbot IA](https://img.shields.io/badge/Chatbot_IA-RAG_sur_mon_CV-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://valentin-fiess.fr/chatbot)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentin-fiess/)
+[![CV](https://img.shields.io/badge/CV-PDF-E34F26?style=for-the-badge)](https://valentin-fiess.fr/assets/assets_index/CV_Valentin_Fiess.pdf)
+
+![Typing](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2200&pause=1400&color=0A66C2&center=true&vCenter=true&width=640&lines=Je+construis+des+agents+IA;Du+RAG+en+production;Des+pipelines+data+fiables;Du+web+propre+et+rapide)
+
+</div>
+
+👉 Essaie mon **chatbot RAG** : il répond en direct sur mon CV et mon parcours → [valentin-fiess.fr/chatbot](https://valentin-fiess.fr/chatbot) · démo sur [Hugging Face](https://huggingface.co/spaces/ValMtp3/Chatbot_IA_CV)
+
+## 🚀 Projets
 
 | | | |
 |---|---|---|
@@ -29,9 +37,10 @@
   <img alt="IA, web & DevOps" src="https://skillicons.dev/icons?i=pytorch,huggingface,mistral,openai,fastapi,react,vuejs,tailwind,postgresql,redis,docker,cloudflare,nginx&perline=14">
 </p>
 
-## 📊 Un peu de stats
+## 📊 Stats
 
 <p align="center">
   <img alt="Profil" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ValMtp3&theme=graywhite">
   <img alt="Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ValMtp3&theme=graywhite">
+  <img alt="Langages les plus utilisés" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ValMtp3&layout=compact&theme=graywhite">
 </p>
