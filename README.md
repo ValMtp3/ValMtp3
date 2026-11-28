@@ -7,7 +7,7 @@
 💼 Chez [Shaarp](https://shaarp.ai) · 🎓 Licence Data/IA, EPSI (RNCP 6)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-valentin--fiess.fr-0A66C2?style=for-the-badge)](https://valentin-fiess.fr)
-[![Chatbot IA](https://img.shields.io/badge/Chatbot_IA-RAG_sur_mon_CV-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://valentin-fiess.fr/chatbot)
+[![Chatbot](https://img.shields.io/badge/Chatbot-valentin--fiess.fr%2Fchatbot-FFD21E?style=for-the-badge)](https://valentin-fiess.fr/chatbot)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentin-fiess/)
 [![CV](https://img.shields.io/badge/CV-PDF-E34F26?style=for-the-badge)](https://valentin-fiess.fr/assets/assets_index/CV_Valentin_Fiess.pdf)
 
@@ -15,7 +15,7 @@
 
 </div>
 
-👉 Essaie mon **chatbot RAG** : il répond en direct sur mon CV et mon parcours → [valentin-fiess.fr/chatbot](https://valentin-fiess.fr/chatbot) · démo sur [Hugging Face](https://huggingface.co/spaces/ValMtp3/Chatbot_IA_CV)
+👉 Essaie mon **chatbot** : il répond en direct sur mon CV et mon parcours → [valentin-fiess.fr/chatbot](https://valentin-fiess.fr/chatbot)
 
 ## 🚀 Projets
 
@@ -34,7 +34,10 @@
   <img alt="Langages" src="https://skillicons.dev/icons?i=python,typescript,javascript,go,rust,html,css&perline=14">
 </p>
 <p>
-  <img alt="IA, web & DevOps" src="https://skillicons.dev/icons?i=pytorch,huggingface,mistral,openai,fastapi,react,vuejs,tailwind,postgresql,redis,docker,cloudflare,nginx&perline=14">
+  <img alt="Data & IA" src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv&perline=14">
+</p>
+<p>
+  <img alt="Web & DevOps" src="https://skillicons.dev/icons?i=fastapi,react,vuejs,tailwind,postgresql,redis,docker,cloudflare,nginx&perline=14">
 </p>
 
 ## 📊 Stats
