@@ -31,13 +31,35 @@
 ## 🛠️ Stack
 
 <p>
-  <img alt="Langages" src="https://skillicons.dev/icons?i=python,typescript,javascript,go,rust,html,css&perline=14">
+  <img height="36" alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg">
+  <img height="36" alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg">
+  <img height="36" alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg">
+  <img height="36" alt="Go" title="Go" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg">
+  <img height="36" alt="Rust" title="Rust" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rust/rust-original.svg">
+  <img height="36" alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg">
+  <img height="36" alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg">
 </p>
 <p>
-  <img alt="Data & IA" src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv&perline=14">
+  <img height="36" alt="PyTorch" title="PyTorch" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg">
+  <img height="36" alt="TensorFlow" title="TensorFlow" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg">
+  <img height="36" alt="scikit-learn" title="scikit-learn" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg">
+  <img height="36" alt="OpenCV" title="OpenCV" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/opencv/opencv-original.svg">
+  <img height="36" alt="pandas" title="pandas" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg">
+  <img height="36" alt="NumPy" title="NumPy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg">
+  <img height="36" width="36" alt="Mistral AI" title="Mistral AI" src="https://cdn.simpleicons.org/mistralai">
+  <img height="36" width="36" alt="LangChain" title="LangChain" src="https://cdn.simpleicons.org/langchain">
+  <img height="36" width="36" alt="Ollama" title="Ollama" src="https://cdn.simpleicons.org/ollama">
 </p>
 <p>
-  <img alt="Web & DevOps" src="https://skillicons.dev/icons?i=fastapi,react,vuejs,tailwind,postgresql,redis,docker,cloudflare,nginx&perline=14">
+  <img height="36" alt="FastAPI" title="FastAPI" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg">
+  <img height="36" alt="React" title="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg">
+  <img height="36" alt="Vue.js" title="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg">
+  <img height="36" alt="Tailwind CSS" title="Tailwind CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg">
+  <img height="36" alt="PostgreSQL" title="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg">
+  <img height="36" alt="Redis" title="Redis" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg">
+  <img height="36" alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg">
+  <img height="36" alt="Cloudflare" title="Cloudflare" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cloudflare/cloudflare-original.svg">
+  <img height="36" alt="Nginx" title="Nginx" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nginx/nginx-original.svg">
 </p>
 
 ## 📊 Stats
